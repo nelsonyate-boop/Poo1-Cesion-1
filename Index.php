@@ -50,6 +50,6 @@ echo $coche1->encender();
 echo "<br>";
 echo $coche2->marchar();
 echo "<"br>";"
-echo $coche3->apagar()
+echo $coche3->apagar();
 
 ?>

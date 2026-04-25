@@ -49,4 +49,7 @@ $coche5 = new coche("Toyota",2024,"negro","camioneta","4 puertas",1.6,0,false,fa
 echo $coche1->encender();
 echo "<br>";
 echo $coche2->marchar();
+echo "<"br>";"
+echo $coche3->apagar()
+
 ?>
